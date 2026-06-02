@@ -1,0 +1,2 @@
+total_shipments,on_time_delivery_rate,delayed_shipment_rate,average_delay_hours,total_shipping_revenue_cad,total_delivery_cost_cad,average_route_risk_score,total_incidents
+100000,75.26,24.74,2.52,7430259.5,18860452.58,16.32,25000

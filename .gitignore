@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+
+# Temporary files
+*.log
+
+# Screenshots
+Screenshot*.png
+Screenshot*.jpg
+Screenshot*.jpeg*.db
+data/tracking_events_dataset.csv
+*.db
+data/tracking_events_dataset.csv

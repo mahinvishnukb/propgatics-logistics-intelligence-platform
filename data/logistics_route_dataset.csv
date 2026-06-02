@@ -1,0 +1,6 @@
+origin,destination,distance_km,duration_hours,transport_profile
+Toronto,Montreal,543.55,8.66,driving-hgv
+Halifax,Moncton,265.46,4.13,driving-hgv
+Calgary,Edmonton,300.44,4.62,driving-hgv
+Ottawa,Toronto,404.47,6.65,driving-hgv
+Vancouver,Kelowna,390.79,6.06,driving-hgv
