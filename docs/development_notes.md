@@ -20,4 +20,26 @@ During dataset generation, I ran into errors such as:
 
 ```text
 NameError: name 'requests' is not defined
-NameError: name 'url' is not defined
+NameError: name 'url' is not defined# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+
+# Temporary files
+*.log
+
+# Large screenshots
+Screenshot*.png
+Screenshot*.jpg
+Screenshot*.jpeg
