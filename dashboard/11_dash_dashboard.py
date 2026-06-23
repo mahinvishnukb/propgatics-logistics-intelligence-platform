@@ -1,4 +1,3 @@
-import sqlite3
 from pathlib import Path
 
 import pandas as pd
@@ -7,12 +6,10 @@ from dash import Dash, dcc, html, dash_table, Input, Output
 import dash_bootstrap_components as dbc
 
 BASE_DIR = Path(__file__).resolve().parent
-DB_PATH = BASE_DIR / "propgatics_logistics.db"
+DATA_DIR = BASE_DIR.parent / "data"
 
-conn = sqlite3.connect(DB_PATH)
-shipments = pd.read_sql_query("SELECT * FROM shipments_enriched", conn)
-incidents = pd.read_sql_query("SELECT * FROM incidents", conn)
-conn.close()
+shipments = pd.read_csv(DATA_DIR / "shipments_enriched_dataset.csv")
+incidents = pd.read_csv(DATA_DIR / "incidents_dataset.csv")
 
 shipments["shipment_date"] = pd.to_datetime(shipments["shipment_date"])
 
